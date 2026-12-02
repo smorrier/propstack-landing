@@ -11,6 +11,7 @@ import { downPaymentArticle } from './rental-property-down-payment-canada';
 import { rentalCashFlowArticle } from './rental-property-cash-flow-canada';
 import { grossRentMultiplierArticle } from './gross-rent-multiplier';
 import { noiArticle } from './what-is-noi';
+import { mortgageRenewalRateIncreaseArticle } from './mortgage-renewal-rate-increase-multiplex';
 
 /** Every published guide, newest first. Add new articles here; the sitemap and /learn read this list. */
 export const LEARN_ARTICLES: readonly LearnArticle[] = [
@@ -26,6 +27,7 @@ export const LEARN_ARTICLES: readonly LearnArticle[] = [
   rentalCashFlowArticle,
   grossRentMultiplierArticle,
   noiArticle,
+  mortgageRenewalRateIncreaseArticle,
 ];
 
 export function getLearnArticle(slug: string): LearnArticle | undefined {
