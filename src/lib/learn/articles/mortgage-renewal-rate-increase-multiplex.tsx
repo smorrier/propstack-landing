@@ -14,8 +14,8 @@ import type { LearnArticle } from '../types';
  *   debt service $54,883 / $57,113 / $59,384 / $64,046, cash flow $13,001 / $10,771 / $8,500 / $3,838,
  *   DSCR 1.24 / 1.19 / 1.14 / 1.06, cash-on-cash 4.82 / 3.99 / 3.15 / 1.42%.
  *   Most a lender sizing to 1.20 would renew = (NOI ÷ 1.20) ÷ (debt service ÷ balance), NOI/1.20 = $56,570:
- *   $689,365 / $662,448 / $637,115 / $590,738, so short by (balance − that) $0 / $6,359 / $31,692 / $78,069.
- *   (Re-running the calculator with the loan sized to $637,115 and $689,365 gives exactly 1.20.)
+ *   $689,366 / $662,449 / $637,110 / $590,739, so short by (balance − that) $0 / $6,358 / $31,696 / $78,067.
+ *   (Re-running the calculator with the loan sized to $637,110 and $689,366 gives 1.20 to two decimals.)
  */
 export const mortgageRenewalRateIncreaseArticle: LearnArticle = {
   slug: 'mortgage-renewal-rate-increase-multiplex',
@@ -151,7 +151,7 @@ export const mortgageRenewalRateIncreaseArticle: LearnArticle = {
               If your lender sizes the renewal to a 1.20 DSCR, the balance it will renew is your NOI divided by 1.20,
               divided by the annual debt service per dollar of balance at the new rate.
             </strong>{' '}
-            Lenders typically want a DSCR of at least 1.20 on multi-unit loans. Not every lender re-tests at renewal, so ask
+            Lenders often want a DSCR of at least 1.20 on conventional multi-unit loans. Not every lender re-tests at renewal, so ask
             yours, but a lender that does will usually size to the new rate on its own underwritten NOI, which may differ from yours.
           </p>
           <p>
@@ -169,15 +169,15 @@ export const mortgageRenewalRateIncreaseArticle: LearnArticle = {
                 </tr>
               </thead>
               <tbody>
-                <tr><td>5.49% (no change)</td><td className="text-right">$689,365</td><td className="text-right">$0</td></tr>
-                <tr><td>5.99% (+0.5)</td><td className="text-right">$662,448</td><td className="text-right">$6,359</td></tr>
-                <tr><td>6.49% (+1)</td><td className="text-right">$637,115</td><td className="text-right">$31,692</td></tr>
-                <tr><td>7.49% (+2)</td><td className="text-right">$590,738</td><td className="text-right">$78,069</td></tr>
+                <tr><td>5.49% (no change)</td><td className="text-right">$689,366</td><td className="text-right">$0</td></tr>
+                <tr><td>5.99% (+0.5)</td><td className="text-right">$662,449</td><td className="text-right">$6,358</td></tr>
+                <tr><td>6.49% (+1)</td><td className="text-right">$637,110</td><td className="text-right">$31,696</td></tr>
+                <tr><td>7.49% (+2)</td><td className="text-right">$590,739</td><td className="text-right">$78,067</td></tr>
               </tbody>
             </table>
           </TableWrap>
           <p>
-            At the same rate the building could carry more than it owes. At +1 point it is $31,692 short, and that
+            At the same rate the building could carry more than it owes. At +1 point it is $31,696 short, and that
             difference is cash you would need to bring, refinance elsewhere or cover some other way. The{' '}
             <Link href="/learn/rental-property-down-payment-canada">down payment guide</Link> shows the same
             DSCR-sized logic at purchase.
@@ -197,7 +197,7 @@ export const mortgageRenewalRateIncreaseArticle: LearnArticle = {
               betting on rates.
             </li>
             <li>
-              <strong>Keep a cushion above 1.20.</strong> A building at 1.24 sat only half a point from failing the test.
+              <strong>Keep a cushion above 1.20.</strong> A building at 1.24 was less than half a point from failing the test.
             </li>
             <li>
               <strong>Plan the paydown.</strong> The shortfall table tells you how much cash a lender sizing to 1.20
@@ -218,14 +218,13 @@ export const mortgageRenewalRateIncreaseArticle: LearnArticle = {
     },
     {
       id: 'renewal-in-propstack',
-      title: 'Test your renewal in PropStack',
+      title: 'Find your renewal balance in PropStack',
       body: (
         <>
           <p>
-            PropStack’s Scenarios include a Renewal preset that adds a point to the renewal rate (you can set the
-            amount) and re-runs the deal, so you can compare cash flow and DSCR before and after. Scenarios are a Pro
-            feature, and you can start with a free trial. You can also run the base deal without an account:{' '}
-            <Link href={TRY_URL}>paste a listing link or enter a deal</Link>.
+            PropStack projects a deal year by year, including the mortgage balance left at the end of each year. The
+            balance at the end of your term is the figure to run the renewal math on. You can run a deal without an
+            account: <Link href={TRY_URL}>paste a listing link or enter a deal</Link>.
           </p>
         </>
       ),
@@ -250,12 +249,7 @@ export const mortgageRenewalRateIncreaseArticle: LearnArticle = {
     {
       question: 'What if my lender will only renew a smaller balance?',
       answer:
-        'You would cover the difference with cash, other financing or a different lender. In our example, at a 6.49% renewal a lender sizing to a 1.20 DSCR would renew up to about $637,000 of the $668,807 balance, leaving $31,692 to cover.',
-    },
-    {
-      question: 'How do I test a renewal rate increase in PropStack?',
-      answer:
-        'Open a deal’s Scenarios and apply the Renewal preset, which adds a point to the renewal rate (the amount is editable), then compare cash flow and DSCR with the base deal. Scenarios are a Pro feature.',
+        'You would cover the difference with cash, other financing or a different lender. In our example, at a 6.49% renewal a lender sizing to a 1.20 DSCR would renew up to about $637,000 of the $668,807 balance, leaving $31,696 to cover.',
     },
   ],
   sources: [
@@ -264,6 +258,16 @@ export const mortgageRenewalRateIncreaseArticle: LearnArticle = {
       publisher: 'Canada Mortgage and Housing Corporation (CMHC)',
       url: 'https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/content/en/reference-guide.pdf',
     },
+    {
+      title: 'DSCR requirements by lender type in Canada',
+      publisher: 'LendCity (updated September 2026)',
+      url: 'https://lendcity.ca/blog/dscr-requirements-by-lender-type-canada/',
+    },
+    {
+      title: 'Residential rent increases',
+      publisher: 'Government of Ontario',
+      url: 'https://www.ontario.ca/page/residential-rent-increases',
+    },
   ],
-  related: ['what-is-dscr', 'rental-property-down-payment-canada'],
+  related: ['what-is-dscr', 'how-to-analyze-a-multiplex-deal', 'rental-property-down-payment-canada'],
 };

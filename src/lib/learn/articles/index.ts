@@ -15,6 +15,7 @@ import { mortgageRenewalRateIncreaseArticle } from './mortgage-renewal-rate-incr
 
 /** Every published guide, newest first. Add new articles here; the sitemap and /learn read this list. */
 export const LEARN_ARTICLES: readonly LearnArticle[] = [
+  mortgageRenewalRateIncreaseArticle,
   capRateVsCashOnCashArticle,
   dscrArticle,
   multiplexAnalysisArticle,
@@ -27,7 +28,6 @@ export const LEARN_ARTICLES: readonly LearnArticle[] = [
   rentalCashFlowArticle,
   grossRentMultiplierArticle,
   noiArticle,
-  mortgageRenewalRateIncreaseArticle,
 ];
 
 export function getLearnArticle(slug: string): LearnArticle | undefined {
