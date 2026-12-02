@@ -322,5 +322,5 @@ export const dscrArticle: LearnArticle = {
       url: 'https://lendcity.ca/blog/dscr-requirements-by-lender-type-canada/',
     },
   ],
-  related: ['cap-rate-vs-cash-on-cash'],
+  related: ['cap-rate-vs-cash-on-cash', 'mortgage-renewal-rate-increase-multiplex'],
 };

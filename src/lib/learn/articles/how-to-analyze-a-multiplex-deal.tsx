@@ -412,5 +412,5 @@ export const multiplexAnalysisArticle: LearnArticle = {
       url: 'https://www.ontario.ca/page/residential-rent-increases',
     },
   ],
-  related: ['what-is-dscr', 'cap-rate-vs-cash-on-cash', 'what-is-noi'],
+  related: ['what-is-dscr', 'cap-rate-vs-cash-on-cash', 'what-is-noi', 'mortgage-renewal-rate-increase-multiplex'],
 };
